@@ -7,5 +7,4 @@ Requirements for the 8 cases:
 3. Include high-length inputs (large arrays to test performance and efficiency).
 4. Include complex scenarios (cascading chain reactions, simultaneous multi-group merges).
 5. Strictly maintain the format: each parameter (position array, speed array, distance integer) must be on its own line per test case, with no extra blank lines anywhere in the output.
-
-added something to prompt.text
+while generating testcase ensure to match given contraint and output format 
