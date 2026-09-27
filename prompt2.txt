@@ -10,3 +10,4 @@ Requirements for the 8 cases:
 
 Bug in api firing detected and fixed
 Bug found in database connection and fixed
+solve git merges
